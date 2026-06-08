@@ -132,6 +132,17 @@ My recent work demonstrates a commitment to quality, performance, and user-centr
 
 ---
 
+## Portfolio Preview
+
+<img width="640" height="358" alt="Screenshot 2026-06-09 021148" src="https://github.com/user-attachments/assets/f3a582ab-5ff2-4af4-a9e1-f9ef376835a4" />
+
+---
+
+##Project Example from Portfolio
+
+<img width="640" height="352" alt="Screenshot 2026-06-09 021117" src="https://github.com/user-attachments/assets/3914b090-a50d-43f9-8d21-c0c9371c7e5b" />
+
+
 ## 🔗 Connect
 
 Explore my work and feel free to reach out if you're interested in discussing AI tools, web performance, or creative engineering solutions.
